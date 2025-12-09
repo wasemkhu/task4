@@ -1,0 +1,54 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    margin-top: 47px;
+    position: fixed;
+    width: 100%;
+
+}
+
+.img{
+
+    color: #0D0E43;
+}
+.pink{
+    color: #FB2E86;
+}
+
+.pink-button{
+    background-color: #FB2E86;
+}
+.list{
+    margin-top: 10px;
+    display: flex;
+    gap: 36px;
+    list-style-type: none;
+}
+
+.header select:hover{
+    color: black;
+}
+.header li:hover{
+    color: #FB2E86;
+}
+.header input{
+    border: 0;
+}
+.header button{
+    border: 0;
+    padding: 5.1px 4px;
+}
+.header form{
+    border: 3px solid #E7E6EF;
+    display: flex;
+}
+.header select{
+    border: 0;
+}
